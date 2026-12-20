@@ -1,22 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:20:00Z",
-  "checkedAt": "2026-12-20T15:20:00Z",
+  "updatedAt": "2026-12-20T16:05:04Z",
+  "checkedAt": "2026-12-20T16:05:04Z",
   "source": "x/@thsottiaux",
   "active": null,
-  "lastAnnouncement": {
-    "postId": "2026-12-20-cet-0100-reference",
-    "postUrl": "https://x.com/thsottiaux",
-    "author": "thsottiaux",
-    "expectedResetAt": "2026-12-20T00:00:00Z",
-    "timing": "by",
-    "appliesTo": [
-      "plus",
-      "pro"
-    ],
-    "quotaScope": "weekly",
-    "status": "expired",
-    "announcedAt": "2026-12-19T18:00:00Z",
-    "summary": "最晚米兰时间 12 月 20 日 01:00 重置（已过期的历史参考记录）"
-  }
+  "lastAnnouncement": null
 }
