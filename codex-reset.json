@@ -1,8 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:05:04Z",
-  "checkedAt": "2026-12-29T21:20:34Z",
+  "updatedAt": "2026-12-29T21:35:16Z",
+  "checkedAt": "2026-12-29T21:35:16Z",
   "source": "x/@thsottiaux",
   "active": null,
-  "lastAnnouncement": null
+  "lastAnnouncement": null,
+  "pendingAnnouncement": {
+    "postId": "2137714741552595054",
+    "postUrl": "https://x.com/thsottiaux/status/2137714741552595054",
+    "author": "thsottiaux",
+    "expectedResetAt": "2026-12-30T08:00:00Z",
+    "timing": "by",
+    "timingEstimated": true,
+    "timingPrecision": "date",
+    "estimateBasis": "End of inferred America/Los_Angeles calendar date 2026-12-29 (exclusive boundary); official exact time unspecified",
+    "appliesTo": [],
+    "quotaScope": null,
+    "status": "announced",
+    "announcedAt": "2026-12-29T00:58:05Z",
+    "summary": "第五次额外重置预告：美西12月29日；柏林12月30日09:00为推算窗口上限，并非官方承诺时刻。套餐及额度范围未确认。"
+  }
 }
