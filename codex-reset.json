@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:20:44Z",
-  "checkedAt": "2026-12-31T04:20:27Z",
+  "updatedAt": "2026-12-31T05:20:38Z",
+  "checkedAt": "2026-12-31T05:20:38Z",
   "source": "x/@thsottiaux",
   "active": null,
   "lastAnnouncement": null,
-  "pendingAnnouncement": null,
+  "pendingAnnouncement": {
+    "postId": "2138488687654748540",
+    "postUrl": "https://x.com/thsottiaux/status/2138488687654748540",
+    "author": "thsottiaux",
+    "expectedResetAt": "2027-01-01T08:00:00Z",
+    "timing": "by",
+    "timingEstimated": true,
+    "timingPrecision": "date",
+    "estimateBasis": "发帖为2026-12-30 20:13 PST，原文 See you tomorrow；按惯用美西时区推断12月31日，以当日结束（2027-01-01 00:00 PST，柏林09:00）作为估计上界，非官方截止时间。",
+    "appliesTo": [],
+    "quotaScope": null,
+    "status": "announced",
+    "announcedAt": "2026-12-31T04:13:28Z",
+    "summary": "第六次额外重置预告：Tibo 在一则戏仿风格的帖子中说明已安排另一轮重置，并称明天见。按美西12月31日推断，最远估算柏林2027年1月1日09:00；具体时间、适用套餐和额度范围未公布，尚未确认已完成。"
+  },
   "lastPendingAnnouncement": {
     "postId": "2138086935554113935",
     "postUrl": "https://x.com/thsottiaux/status/2138086935554113935",
