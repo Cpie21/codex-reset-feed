@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:20:38Z",
-  "checkedAt": "2027-01-01T00:20:28Z",
+  "updatedAt": "2027-01-01T01:20:35Z",
+  "checkedAt": "2027-01-01T01:20:35Z",
   "source": "x/@thsottiaux",
   "active": null,
   "lastAnnouncement": null,
-  "pendingAnnouncement": {
+  "pendingAnnouncement": null,
+  "lastPendingAnnouncement": {
     "postId": "2138488687654748540",
     "postUrl": "https://x.com/thsottiaux/status/2138488687654748540",
     "author": "thsottiaux",
@@ -16,22 +17,11 @@
     "estimateBasis": "发帖为2026-12-30 20:13 PST，原文 See you tomorrow；按惯用美西时区推断12月31日，以当日结束（2027-01-01 00:00 PST，柏林09:00）作为估计上界，非官方截止时间。",
     "appliesTo": [],
     "quotaScope": null,
-    "status": "announced",
+    "status": "completed",
     "announcedAt": "2026-12-31T04:13:28Z",
-    "summary": "第六次额外重置预告：Tibo 在一则戏仿风格的帖子中说明已安排另一轮重置，并称明天见。按美西12月31日推断，最远估算柏林2027年1月1日09:00；具体时间、适用套餐和额度范围未公布，尚未确认已完成。"
-  },
-  "lastPendingAnnouncement": {
-    "postId": "2138086935554113935",
-    "postUrl": "https://x.com/thsottiaux/status/2138086935554113935",
-    "author": "thsottiaux",
-    "expectedResetAt": "2026-12-30T02:00:00Z",
-    "timing": "by",
-    "timingEstimated": false,
-    "timingPrecision": "time",
-    "appliesTo": [],
-    "quotaScope": null,
-    "status": "expired",
-    "announcedAt": "2026-12-30T01:37:03Z",
-    "summary": "第五次额外重置：Tibo 宣布已启动，最晚美西12月29日18:00（柏林12月30日03:00）完成传播；此前估算09:00被替代。时限已过，实际完成及套餐、额度范围未独立确认；称这将是近期最后一次。"
+    "summary": "第六次额外重置：Tibo 于2027年1月1日01:10 UTC（米兰02:10、北京时间09:10）发布新年全量重置消息；两处独立公开存档一致，原X网页无法直接读取。此前预告的估计上界已被实际重置公告取代；具体套餐及账户传播完成情况未单独确认。",
+    "completionPostId": "2138805081932001443",
+    "completionPostUrl": "https://x.com/thsottiaux/status/2138805081932001443",
+    "completionAnnouncedAt": "2027-01-01T01:10:00Z"
   }
 }
